@@ -6,8 +6,7 @@
 Code and data for the paper:
 
 > **Minimizing the Spectral Radius: A New Principle for Optimal Teaching. Evidence from Madagascar**
-> Elysa Marie Alfredine Razafindrafara, Mahefa Abel Razafinirina, Jean Berky Nguala, Solym Manou-Abi, Angelo Raherinirina.
-> *Journal of Applied Statistics*, 2026.
+Alfredine Razafindrafara, E. M., Abel Razafinirina, M., Berky Nguala, J., Manou-Abi, S., & Raherinirina, A. (2026). Minimizing the spectral radius: a new principle for optimal teaching. evidence from Madagascar. Journal of Applied Statistics, 1–28. https://doi.org/10.1080/02664763.2026.2768858
 
 ## Overview
 
@@ -68,7 +67,6 @@ At this scale reading is **not** nilpotent: ρ̂ lies between 0.22 and 0.53 in e
         └── fig_rho_regions.pdf/png, fig_rho_vs_time.pdf/png
 ```
 
-> **To complete:** replace the two `<original cohort ...>` lines with the actual file names of your scripts and data for Sections 5.1–5.6, and add a run command for them under "Reproducing the results".
 
 ## Installation
 
@@ -144,7 +142,7 @@ Known issues in the raw files, which the scripts handle:
 ## Citation
 
 ```bibtex
-@article{Alfredine Razafindrafara30112026,
+@article{Razafindrafara30112026,
 author = {Alfredine Razafindrafara, Elysa Marie and Abel Razafinirina, Mahefa and Berky Nguala, Jean and Manou-Abi, Solym and Raherinirina, Angelo},
 title = {Minimizing the spectral radius: a new principle for optimal teaching. evidence from Madagascar},
 journal = {Journal of Applied Statistics},
