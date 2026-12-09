@@ -2,14 +2,12 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-<!-- Add the arXiv / DOI badge once the identifier exists:
-[![arXiv](https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b.svg)](https://arxiv.org/abs/XXXX.XXXXX) -->
 
 Code and data for the paper:
 
 > **Minimizing the Spectral Radius: A New Principle for Optimal Teaching. Evidence from Madagascar**
 > Elysa Marie Alfredine Razafindrafara, Mahefa Abel Razafinirina, Jean Berky Nguala, Solym Manou-Abi, Angelo Raherinirina.
-> *Journal of Applied Statistics* (under revision, 2026).
+> *Journal of Applied Statistics*, 2026.
 
 ## Overview
 
@@ -146,12 +144,18 @@ Known issues in the raw files, which the scripts handle:
 ## Citation
 
 ```bibtex
-@article{razafindrafara2026spectral,
-  title   = {Minimizing the Spectral Radius: A New Principle for Optimal Teaching. Evidence from Madagascar},
-  author  = {Razafindrafara, Elysa Marie Alfredine and Razafinirina, Mahefa Abel and Nguala, Jean Berky and Manou-Abi, Solym and Raherinirina, Angelo},
-  journal = {Journal of Applied Statistics},
-  year    = {2026},
-  note    = {Under revision}
+@article{Alfredine Razafindrafara30112026,
+author = {Alfredine Razafindrafara, Elysa Marie and Abel Razafinirina, Mahefa and Berky Nguala, Jean and Manou-Abi, Solym and Raherinirina, Angelo},
+title = {Minimizing the spectral radius: a new principle for optimal teaching. evidence from Madagascar},
+journal = {Journal of Applied Statistics},
+volume = {0},
+number = {0},
+pages = {1--28},
+year = {2026},
+publisher = {Taylor \& Francis},
+doi = {10.1080/02664763.2026.2768858},
+URL = {https://doi.org/10.1080/02664763.2026.2768858},
+eprint = {https://doi.org/10.1080/02664763.2026.2768858}
 }
 ```
 
